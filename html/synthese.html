@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Synthèse et contact | Cap sur demain</title>
+        <meta name="description" content="Notre avis sur les trois activités et formulaire de contact.">
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+    </head>
+    <body>
+        <a class="evitement" href="#contenu">Aller au contenu</a>
+        <header>
+            <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="">Cap sur demain</a>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="association.html">L’association</a></li>
+                    <li><a href="musique.html">Musique</a></li>
+                    <li><a href="cinema.html">Cinéma</a></li>
+                    <li><a href="jeux.html">Jeux</a></li>
+                    <li><a href="synthese.html" aria-current="page">Synthèse et contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main id="contenu">
+            <div class="hero">
+                <div>
+                    <h1>Quelle activité choisir ?</h1>
+                    <p>Notre avis en bref, puis un formulaire pour nous écrire.</p>
+                </div>
+            </div>
+            <section>
+                <h2>Synthèse des activités</h2>
+                <div class="tableau">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Activité</th>
+                                <th scope="col">Quand</th>
+                                <th scope="col">Places</th>
+                                <th scope="col">Notre avis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"><a href="musique.html">Musique</a></th>
+                                <td>Mercredi</td>
+                                <td>8</td>
+                                <td>Apaisante et accessible, idéale pour prendre confiance.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="cinema.html">Cinéma</a></th>
+                                <td>Un samedi sur deux</td>
+                                <td>12</td>
+                                <td>La plus collective, parfaite pour créer un projet commun.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="jeux.html">Jeux</a></th>
+                                <td>Vendredi soir</td>
+                                <td>16</td>
+                                <td>La plus conviviale, pour faire des rencontres rapidement.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="contact">
+                <h2>Nous écrire</h2>
+                <p>E-mail (fictif) : <a href="mailto:contact@example.org">contact@example.org</a><span class="ligne">Adresse (fictive) : Maison des associations, 1 place des Cultures.</span></p>
+                <form class="formulaire" action="mailto:contact@example.org" method="post" enctype="text/plain">
+                    <fieldset>
+                        <legend>Contact</legend>
+                        <label for="nom">Nom et prénom</label>
+                        <input type="text" id="nom" name="nom" autocomplete="name" required>
+                        <label for="age">Ton âge</label>
+                        <input type="number" id="age" name="age" min="6" max="120">
+                        <label for="email">Ton e-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                        <label for="activite">Activité</label>
+                        <select id="activite" name="activite">
+                            <option>Musique</option>
+                            <option>Cinéma</option>
+                            <option>Jeux</option>
+                        </select>
+                        <label for="message">Ton message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <button type="submit">Envoyer avec ma messagerie</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Cap sur demain, association fictive créée pour un projet pédagogique (IUT de Meaux).</p>
+            <p><a href="synthese.html#contact">Nous contacter</a></p>
+        </footer>
+    </body>
+</html>
